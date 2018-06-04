@@ -4,6 +4,8 @@
 
 ## Ziele
 
+- Kurz die Ziele des Projektes erläutern 
+
 
 
 
