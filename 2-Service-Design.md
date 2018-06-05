@@ -6,5 +6,6 @@
 
 # IoT Design Prinzipien
 
+## Funktionale und nicht funktionale Anforderungen ?
 
 # Use Case Diagramm ?
