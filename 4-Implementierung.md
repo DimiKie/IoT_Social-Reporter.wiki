@@ -122,4 +122,8 @@ Der Code für Twitter und das Auslösen von Fotos wurden zusammengefügt. Der Co
 
 Eine andere Möglichkeit, um die Zeitintervalle festzulegen, ist die Installation von Scheduled Tasks. Es handelt sich dabei, um eine GUI Oberfläche. Hier können  die Zeiteinstellungen einfach angegeben werden.
 
+![15](https://user-images.githubusercontent.com/17965481/41442909-0d1f7556-703a-11e8-9236-d6fc2752d710.JPG)
+
+
+Um den richtigen command-Pfad rauszufinden, muss diese Anleitung befolgt werden:
 
