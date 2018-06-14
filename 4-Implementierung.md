@@ -24,4 +24,7 @@ Bessere Qualität  Bild mit Banner
 
 Bild ohne Banner
 
+![6](https://user-images.githubusercontent.com/17965481/41442352-196954c4-7037-11e8-88b3-9168e0b74073.JPG)
+
+
 
