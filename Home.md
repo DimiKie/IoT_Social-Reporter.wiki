@@ -10,7 +10,7 @@ In Anbetracht der zunehmenden Wichtigkeit von sozialen Netzwerken, wie z.B. _Twi
 
 <BILD>
 
-Schlussfolgernd ist es das grundlegende Ziel des Projektes **SocialReporter** den Alltag eines beliebigen Dozenten am Herman Hollerith Zentrum festzuhalten. Hierzu soll es dem Dozenten ermöglich werden, dass anhand eines leichtgewichtigen Kamerasystems Aufnahmen einer beliebigen Vorlesung durchgeführt und diese - unter stetiger Kontrolle des Dozenten- in den sozialen Medien verbreitet werden. Dem Dozenten werden diesbezüglich drei in einem Raum positionierte Kamera zur Verfügung gestellt, die anhand vorab eingestellter zeitlicher Intervalle sowie manueller Auslösung, Aufnahmen durchführen und diese eigenständig - passend zur aktuellen Vorlesung - in den sozialen Medien verbreiten.
+Schlussfolgernd ist es das grundlegende Ziel des Projektes **SocialReporter** den Alltag eines beliebigen Dozenten am Herman Hollerith Zentrum festzuhalten. Hierzu soll es dem Dozenten ermöglich werden, dass anhand eines leichtgewichtigen Kamerasystems Aufnahmen einer beliebigen Vorlesung durchgeführt und diese - unter stetiger Kontrolle des Dozenten- in den sozialen Medien verbreitet werden. Dem Dozenten werden diesbezüglich drei in einem Raum positionierte Kamera zur Verfügung gestellt, die anhand vorab eingestellter zeitlicher Intervalle sowie manueller Auslösung, Aufnahmen durchführen und diese eigenständig - mit passend zur aktuellen Vorlesung generierten Texten - in den sozialen Medien verbreiten.
 
 
 
