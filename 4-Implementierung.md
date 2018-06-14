@@ -13,5 +13,5 @@ Schlechte Qualität (Standardeinstellung)
 ![3](https://user-images.githubusercontent.com/17965481/41442170-240409ac-7036-11e8-999b-f7da4a31b2a3.JPG)
 
 **3.Schritt Verbesserung der Bildqualität auf 1280x720**
-##Image2 ist die Bezeichnung der Bilddatei
+ ##Image2 ist die Bezeichnung der Bilddatei
 
