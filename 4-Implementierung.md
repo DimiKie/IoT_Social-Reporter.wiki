@@ -14,9 +14,9 @@ Schlechte Qualität (Standardeinstellung)
 
 **3.Schritt Verbesserung der Bildqualität auf 1280x720**
 
- ##Image2 ist die Bezeichnung der Bilddatei
+ Image2 ist die Bezeichnung der Bilddatei
 
 ![4](https://user-images.githubusercontent.com/17965481/41442264-9eb4e1b2-7036-11e8-88eb-e131e366e4e1.JPG)
 
-Bessere Qualität  Bild mit Banner
+Bessere Qualität  Bild mit Banner
 
