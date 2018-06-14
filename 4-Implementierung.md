@@ -8,4 +8,5 @@
 
 ![2](https://user-images.githubusercontent.com/17965481/41442105-ef3296b2-7035-11e8-95d8-73ddad15fe5b.JPG)
 
+Schlechte Qualität (Standardeinstellung)
 
