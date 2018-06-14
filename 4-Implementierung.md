@@ -118,4 +118,8 @@ Der Code für Twitter und das Auslösen von Fotos wurden zusammengefügt. Der Co
 7.	Schritt: Automatisierung des Postings auf Twitter mit Crontab  
 7.1 Wenn „Crontab –e“ in die Commandzeile geschrieben wird, können die Einstellungen des Zeitintervalls festgelegt werden. Durch die Einstellungen kann das Programm ausgeführt werden.
 
+![14](https://user-images.githubusercontent.com/17965481/41442892-e6c5e570-7039-11e8-99c9-6638233ef7a6.JPG)
+
+Eine andere Möglichkeit, um die Zeitintervalle festzulegen, ist die Installation von Scheduled Tasks. Es handelt sich dabei, um eine GUI Oberfläche. Hier können  die Zeiteinstellungen einfach angegeben werden.
+
 
