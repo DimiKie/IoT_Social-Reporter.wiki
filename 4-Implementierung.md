@@ -87,7 +87,11 @@ Das Programm führt eine Serie von Bildern aus. Es werden fünf Bilder im 2 Seku
 -	Verknüpft Twitter mit dem Programm und erstellt die dazugehörigen Tokens, um die Verbindung herzustellen
 
 
+![8](https://user-images.githubusercontent.com/17965481/41442647-960f81c8-7038-11e8-9a99-07a32f3e1964.JPG)
+
 
 5.3	Zugang zum Application Interface wurde hergestellt
 
 5.4	Die Tokens werden in eine Json-Datei geschrieben 
+
+
