@@ -5,6 +5,8 @@
 
 # Business Model Canvas
 
+![business_canvas](https://user-images.githubusercontent.com/17965481/41441146-a3f7c6c6-7031-11e8-8113-1516afaa1cdc.JPG)
+
 
 
 # IoT Design Prinzipien
