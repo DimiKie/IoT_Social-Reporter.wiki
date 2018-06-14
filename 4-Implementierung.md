@@ -127,3 +127,5 @@ Eine andere Möglichkeit, um die Zeitintervalle festzulegen, ist die Installatio
 
 Um den richtigen command-Pfad rauszufinden, muss diese Anleitung befolgt werden:
 
+![16](https://user-images.githubusercontent.com/17965481/41442952-426be208-703a-11e8-8f44-80295547b44e.JPG)
+
