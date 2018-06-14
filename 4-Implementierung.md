@@ -87,6 +87,7 @@ while (i<=count):
         break
     time.sleep(t)   # wait the defined time t(s) between pictures
 print ("Finished!") # print to show when finished
+
 Das Programm führt eine Serie von Bildern aus. Es werden fünf Bilder im 2 Sekunden-Takt ausgelöst. Die Bezeichnung der Bilder wird nach Jahr-Monat-Tag und Uhrzeit in jpeg gespeichert. 
 
 
