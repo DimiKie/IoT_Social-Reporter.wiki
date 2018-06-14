@@ -20,3 +20,8 @@ Schlechte Qualität (Standardeinstellung)
 
 Bessere Qualität  Bild mit Banner
 
+![5](https://user-images.githubusercontent.com/17965481/41442321-ee2a3cd8-7036-11e8-90da-9ce7f2c6bc51.JPG)
+
+Bild ohne Banner
+
+
