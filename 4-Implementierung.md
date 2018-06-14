@@ -113,3 +113,9 @@ Das Programm führt eine Serie von Bildern aus. Es werden fünf Bilder im 2 Seku
 6.	Schritt: Code variabel gestaltet
 Der Code für Twitter und das Auslösen von Fotos wurden zusammengefügt. Der Code wurde durch die Codierung von Variablen flexibler gemacht.
 
+![13](https://user-images.githubusercontent.com/17965481/41442869-c1525fd0-7039-11e8-8762-75c60d1d1eb2.JPG)
+
+7.	Schritt: Automatisierung des Postings auf Twitter mit Crontab  
+7.1 Wenn „Crontab –e“ in die Commandzeile geschrieben wird, können die Einstellungen des Zeitintervalls festgelegt werden. Durch die Einstellungen kann das Programm ausgeführt werden.
+
+
