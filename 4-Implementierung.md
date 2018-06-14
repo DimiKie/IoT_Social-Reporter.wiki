@@ -31,23 +31,40 @@ Bild ohne Banner
 **4.Schritt: Erstes Python Programm für die Serienaufnahme**
 
  Program to take a series of pictures
+
 import os
+
 import datetime
+
 import time
+
 from threading import Thread
+
 def picFunc():
+
     os.system("fswebcam -d /dev/video0 -r 1280x720 Documents/Pictures/%s.jpg" %datetime.datetime.utcnow().strftime("%Y-%m-%d-%H:%M:%S"))
-t=2    # initialise the pause between pictures in seconds           
+
+t=2    # initialise the pause between pictures in seconds   
+        
 count=5 # initialise the number of pictures to be taken
+
 i=1       # initialise (reset) the counting sequence
+
 totalTime=(t*count) # Calculate the time in seconds
-# Take a series of pictures one every t seconds
+
+ Take a series of pictures one every t seconds
+
 while (i<=count):
+
     # initialise variables
+
     leftTimeH=0
+
     leftTimeM=0
+
     leftTimeS=0
-    # taking a picture by calling a command line prompt
+
+    taking a picture by calling a command line prompt
     x=Thread(target=picFunc)
     x.start()
     totalTime=(t*(count-i))     # Calculate the time in seconds
