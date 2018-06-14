@@ -107,6 +107,7 @@ Das Programm führt eine Serie von Bildern aus. Es werden fünf Bilder im 2 Seku
 
 	Ergebnis des Tweeds
 
+![12](https://user-images.githubusercontent.com/17965481/41442846-9c1f3b98-7039-11e8-9b37-a4b9ed212ac0.JPG)
 
 
 6.	Schritt: Code variabel gestaltet
