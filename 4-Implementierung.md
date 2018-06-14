@@ -108,3 +108,7 @@ Das Programm führt eine Serie von Bildern aus. Es werden fünf Bilder im 2 Seku
 	Ergebnis des Tweeds
 
 
+
+6.	Schritt: Code variabel gestaltet
+Der Code für Twitter und das Auslösen von Fotos wurden zusammengefügt. Der Code wurde durch die Codierung von Variablen flexibler gemacht.
+
