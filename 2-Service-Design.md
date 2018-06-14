@@ -11,6 +11,22 @@
 
 # IoT Design Prinzipien
 
+## Unsichtbarkeit:
+Teilweise gegeben  nach bestimmter Zeit wird ein Foto geschossen. Dieses Foto wird auf einer integrierten Webseite angezeigt (Verknüpfung der Hashtags mit dem Kalender)
+
+
+## Manueller Vorgang:
+Manuelle Auswahl der Bilder und Texte für die Hashtags
+Manuelle Einstellung der Zeitintervalle der Bilder
+
+## Rückkopplung
+Feedback  Eine Nachricht wird auf der Webseite angezeigt, das ein Foto auf der sozialen Plattform hochgeladen wurde 
+Zeit und Datum des Uploads sind auf der Webseite nachverfolgbar
+
+## Security
+Einloggen von externen Leuten wird durch eine Passworteingabe verhindert
+
+
 ## Funktionale und nicht funktionale Anforderungen ?
 
 # Use Case Diagramm 
