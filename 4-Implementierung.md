@@ -77,3 +77,9 @@ while (i<=count):
 print ("Finished!") # print to show when finished
 
 Das Programm führt eine Serie von Bildern aus. Es werden fünf Bilder im 2 Sekunden-Takt ausgelöst. Die Bezeichnung der Bilder wird nach Jahr-Monat-Tag und Uhrzeit in jpeg gespeichert. 
+
+**5.	Schritt: Bilder in Twitter posten**
+
+5.1	Registrierung in Twitter
+5.2	Erstellung der Twitter Applikation 
+-	Verknüpft Twitter mit dem Programm und erstellt die dazugehörigen Tokens, um die Verbindung herzustellen
