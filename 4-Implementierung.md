@@ -98,5 +98,11 @@ Das Programm führt eine Serie von Bildern aus. Es werden fünf Bilder im 2 Seku
 
 5.5	Installation von Tweepy (Python Modul)
 
+![10](https://user-images.githubusercontent.com/17965481/41442778-31e111fc-7039-11e8-8df2-1f7dd3bd7ac0.JPG)
+
+5.6	Es wurde ein Programm geschrieben, damit das ausgewählte Foto mit dem Status gepostet wird
+
+
+	Ergebnis des Tweeds
 
 
