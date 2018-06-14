@@ -37,6 +37,7 @@ import datetime
 import time
 from threading import Thread
 def picFunc():
+
     os.system("fswebcam -d /dev/video0 -r 1280x720 Documents/Pictures/%s.jpg" %datetime.datetime.utcnow().strftime("%Y-%m-%d-%H:%M:%S"))
 t=2    # initialise the pause between pictures in seconds           
 count=5 # initialise the number of pictures to be taken
