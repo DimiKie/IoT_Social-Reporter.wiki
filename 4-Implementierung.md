@@ -96,3 +96,7 @@ Das Programm führt eine Serie von Bildern aus. Es werden fünf Bilder im 2 Seku
 
 ![9](https://user-images.githubusercontent.com/17965481/41442688-c904d42a-7038-11e8-9bc5-20ab4ec44b7a.JPG)
 
+5.5	Installation von Tweepy (Python Modul)
+
+
+
