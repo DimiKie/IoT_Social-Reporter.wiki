@@ -28,40 +28,25 @@ Bild ohne Banner
 
 ![7](https://user-images.githubusercontent.com/17965481/41442400-417ba87c-7037-11e8-8770-9ff361f29ca0.JPG)
 
+
 **4.Schritt: Erstes Python Programm für die Serienaufnahme**
 
- Program to take a series of pictures
-
+Program to take a series of pictures
 import os
-
 import datetime
-
 import time
-
 from threading import Thread
-
 def picFunc():
-
     os.system("fswebcam -d /dev/video0 -r 1280x720 Documents/Pictures/%s.jpg" %datetime.datetime.utcnow().strftime("%Y-%m-%d-%H:%M:%S"))
-
-t=2    # initialise the pause between pictures in seconds   
-        
+t=2    # initialise the pause between pictures in seconds           
 count=5 # initialise the number of pictures to be taken
-
 i=1       # initialise (reset) the counting sequence
-
 totalTime=(t*count) # Calculate the time in seconds
-
- Take a series of pictures one every t seconds
-
+# Take a series of pictures one every t seconds
 while (i<=count):
-
     # initialise variables
-
     leftTimeH=0
-
     leftTimeM=0
-
     leftTimeS=0
 
     taking a picture by calling a command line prompt
@@ -89,6 +74,3 @@ while (i<=count):
 print ("Finished!") # print to show when finished
 
 Das Programm führt eine Serie von Bildern aus. Es werden fünf Bilder im 2 Sekunden-Takt ausgelöst. Die Bezeichnung der Bilder wird nach Jahr-Monat-Tag und Uhrzeit in jpeg gespeichert. 
-
-
-
