@@ -102,6 +102,8 @@ Das Programm führt eine Serie von Bildern aus. Es werden fünf Bilder im 2 Seku
 
 5.6	Es wurde ein Programm geschrieben, damit das ausgewählte Foto mit dem Status gepostet wird
 
+![11](https://user-images.githubusercontent.com/17965481/41442815-6041f0de-7039-11e8-8e7d-b72c964c5df7.JPG)
+
 
 	Ergebnis des Tweeds
 
