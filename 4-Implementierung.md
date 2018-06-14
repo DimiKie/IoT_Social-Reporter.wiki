@@ -81,5 +81,13 @@ Das Programm führt eine Serie von Bildern aus. Es werden fünf Bilder im 2 Seku
 **5.	Schritt: Bilder in Twitter posten**
 
 5.1	Registrierung in Twitter
+
 5.2	Erstellung der Twitter Applikation 
+
 -	Verknüpft Twitter mit dem Programm und erstellt die dazugehörigen Tokens, um die Verbindung herzustellen
+
+
+
+5.3	Zugang zum Application Interface wurde hergestellt
+
+5.4	Die Tokens werden in eine Json-Datei geschrieben 
