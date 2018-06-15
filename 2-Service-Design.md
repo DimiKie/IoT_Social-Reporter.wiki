@@ -12,7 +12,7 @@
 # IoT Design Prinzipien
 
 ## Unsichtbarkeit:
-Teilweise gegeben  nach bestimmter Zeit wird ein Foto geschossen. Dieses Foto wird auf einer integrierten Webseite angezeigt (Verknüpfung der Hashtags mit dem Kalender)
+Eine Aktivität,die im Hintergrund ohne eine fremde Einwirkung stattfindet. In unserem Anwendungsfall ist die Unsichtbarkeit teilweise gegeben.  nach bestimmter Zeit wird ein Foto geschossen. Dieses Foto wird auf einer integrierten Webseite angezeigt (Verknüpfung der Hashtags mit dem Kalender)
 
 
 ## Manueller Vorgang:
