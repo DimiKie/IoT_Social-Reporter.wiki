@@ -12,15 +12,14 @@
 # IoT Design Prinzipien
 
 ## Unsichtbarkeit:
-Eine Aktivität,die im Hintergrund ohne eine fremde Einwirkung stattfindet. In unserem Anwendungsfall ist die Unsichtbarkeit teilweise gegeben.  nach bestimmter Zeit wird ein Foto geschossen. Dieses Foto wird auf einer integrierten Webseite angezeigt (Verknüpfung der Hashtags mit dem Kalender)
-
+Das erste Designprinzip beschreibt eine Aktivität,die im Hintergrund ohne eine fremde Einwirkung stattfindet. In unserem Anwendungsfall ist die Unsichtbarkeit teilweise gegeben. Durch die Einstellung des Zeitintervalls (9 Uhr - 17 Uhr, 1 Bild/h, Montag - Freitag), in der die Bilder erstellt werden, muss der Anwender keine Interaktion mit dem System vornehmen. Die Bilder werden durch die Verknüpfung mit dem Twitter Account, nach dem erstellen der Fotos vollautomatisiert mit einem vordefinierten Text gepostet. //Dieses Foto wird auf einer integrierten Webseite angezeigt (Verknüpfung der Hashtags mit dem Kalender)
 
 ## Manueller Vorgang:
-Manuelle Auswahl der Bilder und Texte für die Hashtags
-Manuelle Einstellung der Zeitintervalle der Bilder
+Die manuelle Auswahl der Bilder, sowie die Texte für die Hashtags können auf eine Webseite ausgewählt werden. Die Auswahl der Bilder erfolgt durch den Zugriff auf die zwei Respberry Pis, auf denen die Bilder gespeichert werden. Die manuelle Einstellung der Zeitintervalle der Bilder können auf einem Interface eingestellt werden.
 
 ## Rückkopplung
-Feedback  Eine Nachricht wird auf der Webseite angezeigt, das ein Foto auf der sozialen Plattform hochgeladen wurde 
+Auf der Webseite
+Eine Nachricht wird auf der Webseite angezeigt, das ein Foto auf der sozialen Plattform hochgeladen wurde 
 Zeit und Datum des Uploads sind auf der Webseite nachverfolgbar
 
 ## Security
