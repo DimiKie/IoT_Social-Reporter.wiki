@@ -9,6 +9,7 @@
 * [Minimal Viable Product (MVP) & Projektziel](https://github.com/DimiKie/IoT_Social-Reporter/wiki/03.-Minimal-Viable-Product-(MVP)-&-Projektziel)
 * [Grobkonzept](https://github.com/DimiKie/IoT_Social-Reporter/wiki/04.-Grobkonzept)
 * [Service Design](https://github.com/DimiKie/IoT_Social-Reporter/wiki/05.-Service-Design)
+* [IoT-Prinzipien](https://github.com/DimiKie/IoT_Social-Reporter/wiki/06.-Iot-Prinzipien)
 * [Architektur](https://github.com/DimiKie/IoT_Social-Reporter/wiki/06.-Architektur)
 * [Implementierung](https://github.com/DimiKie/IoT_Social-Reporter/wiki/07.-Implementierung)
 * [Versuchsaufbau](https://github.com/DimiKie/IoT_Social-Reporter/wiki/08.-Versuchsaufbau)
