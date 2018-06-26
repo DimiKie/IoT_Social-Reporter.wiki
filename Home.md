@@ -1,4 +1,4 @@
-## **Welcome to the IoT_Social-Reporter wiki!**
+## **Willkommen zum IoT-Social-Reporter Wiki!**
 
 Herzlich Willkommen auf dem Wiki des Projekts *SocialReporter*! Die zugrundeliegende Dokumentation beschränkt sich auf die Darstellung der innerhalb des Projekts geschaffenen Inhalte. Die Anfertigung des Projekts wurde innerhalb eines zweitägigen Hackathons am Herman Hollerith Zentrum in Böblingen durchgeführt. 
 
