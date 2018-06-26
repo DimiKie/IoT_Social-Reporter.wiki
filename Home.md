@@ -9,7 +9,7 @@ Das Projekt strukturiert sich in die folgend dargestellten Bestandteile:
 * [Einführung](https://github.com/DimiKie/IoT_Social-Reporter/wiki/00.-Einf%C3%BChrung)
 * [Projektteilnehmer & Verantwortlichkeiten](https://github.com/DimiKie/IoT_Social-Reporter/wiki/01.-Projektteilnehmer-&-Verantwortlichkeiten)
 * [Projektvorgehen](https://github.com/DimiKie/IoT_Social-Reporter/wiki/02.-Projektvorgehen)
-* [Minimal Viable Product (MVP) & Projektziel](https://github.com/DimiKie/IoT_Social-Reporter/wiki/03.-Minimal-Viable-Product-(MVP)-&-Projektziel)
+* [Minimal Projektziel & Minimal Viable Product (MVP)](https://github.com/DimiKie/IoT_Social-Reporter/wiki/03.-Minimal-Viable-Product-(MVP)-&-Projektziel)
 * [Grobkonzept](https://github.com/DimiKie/IoT_Social-Reporter/wiki/04.-Grobkonzept)
 * [Service Design](https://github.com/DimiKie/IoT_Social-Reporter/wiki/05.-Service-Design)
 * [IoT-Prinzipien](https://github.com/DimiKie/IoT_Social-Reporter/wiki/06.-Iot-Prinzipien)
