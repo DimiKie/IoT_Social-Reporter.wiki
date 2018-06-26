@@ -4,7 +4,7 @@ Herzlich Willkommen auf dem Wiki des Projekts *SocialReporter*! Die zugrundelieg
 
 ![Logo](https://user-images.githubusercontent.com/40242635/41404819-763f4ed4-6fc8-11e8-85f9-5d244240c5f8.PNG)
 
-## Struktur
+## Strukturverzeichnis des Projekts
 * [Einführung](https://github.com/DimiKie/IoT_Social-Reporter/wiki/00.-Einf%C3%BChrung)
 * [Projektteilnehmer & Verantwortlichkeiten](https://github.com/DimiKie/IoT_Social-Reporter/wiki/01.-Projektteilnehmer-&-Verantwortlichkeiten)
 * [Projektvorgehen](https://github.com/DimiKie/IoT_Social-Reporter/wiki/02.-Projektvorgehen)
