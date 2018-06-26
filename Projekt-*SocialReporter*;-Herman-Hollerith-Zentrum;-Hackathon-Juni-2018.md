@@ -1,1 +1,0 @@
-Projekt *SocialReporter*; Herman Hollerith Zentrum; Hackathon Juni 2018
