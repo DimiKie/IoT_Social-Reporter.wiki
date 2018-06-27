@@ -16,6 +16,6 @@ Das Projekt strukturiert sich in die folgend dargestellten Bestandteile:
 * [IoT-Prinzipien](https://github.com/DimiKie/IoT_Social-Reporter/wiki/07.-Iot-Prinzipien)
 * [Architektur](https://github.com/DimiKie/IoT_Social-Reporter/wiki/08.-Architektur)
 * [Implementierung (automatisiertes Posten)](https://github.com/DimiKie/IoT_Social-Reporter/wiki/09.-Implementierung-(automatisiertes-Posten))
-* [Implementierung (manuelles Posten)](https://github.com/DimiKie/IoT_Social-Reporter/wiki/10.-Implementierung-manuelles-Posten))
+* [Implementierung (manuelles Posten)](https://github.com/DimiKie/IoT_Social-Reporter/wiki/10.-Implementierung-(manuelles-Posten))
 * [Ausblick](https://github.com/DimiKie/IoT_Social-Reporter/wiki/11.--Ausblick)
 * [Präsentation und Erklärvideo](https://github.com/DimiKie/IoT_Social-Reporter/wiki/12.-Pr%C3%A4sentation-und-Erkl%C3%A4rvideo)
