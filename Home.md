@@ -2,7 +2,7 @@
 
 Hallo und herzlich Willkommen auf dem Wiki des Projekts **SocialReporter**! Die zugrundeliegende Dokumentation beschränkt sich auf die Darstellung der im Projekt geschaffenen Inhalte. Das Projekt **SocialReports** wurde im Juni 2018 innerhalb eines zweitägigen Hackathons, am Herman Hollerith Zentrum, in Böblingen, durchgeführt. 
 
-![Logo](https://user-images.githubusercontent.com/40242635/41404819-763f4ed4-6fc8-11e8-85f9-5d244240c5f8.PNG)
+![Logo](https://user-images.githubusercontent.com/40242635/41986851-b494d360-7a37-11e8-8a7c-d697c937cc45.PNG)
 
 ## Strukturverzeichnis des Projekts
 Das Projekt strukturiert sich in die folgend dargestellten Bestandteile:
